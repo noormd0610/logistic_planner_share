@@ -1,0 +1,21 @@
+ {
+  "name": "logistic-planner",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix backEnd\" \"npm run dev --prefix frontEnd\"",
+    "start:backend": "npm run dev --prefix backEnd",
+    "start:frontend": "npm run dev --prefix frontEnd"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.5"
+  },
+  "dependencies": {
+    "lucide-react": "^0.576.0",
+    "react-icons": "^5.5.0",
+    "react-router-dom": "^7.13.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}
